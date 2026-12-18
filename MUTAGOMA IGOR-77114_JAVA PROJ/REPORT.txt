@@ -1,0 +1,1 @@
+ProductRepository is empty but has save, findById, findAll and deleteById because it extends JpaRepository, which already declares them. At startup Spring Data generates the implementation automatically (based on SimpleJpaRepository) and injects it into ProductService. Hibernate turns the calls into SQL, visible in the console thanks to logging.level.org.hibernate.SQL=DEBUG
